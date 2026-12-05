@@ -19,6 +19,9 @@ export const metadata: Metadata = {
     icons: {
         icon: '/images/logo.png',
     },
+    other: {
+        'p:domain_verify': '096ee5eb925ffddae38ddd4c76af72b8',
+    },
 };
 
 export default function RootLayout({
